@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- Main webpage structure. Template by CodingNepal -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Ensures responsive behavior on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Login and Registration Form - creta</title>
+
+    <!-- Google Material Icons for UI icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0"
+    />
+
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Script handling form toggles & navbar behavior -->
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <!-- Website Header / Navigation Bar -->
+    <header>
+      <nav class="navbar">
+        <!-- Hamburger icon for opening mobile navigation -->
+        <span class="hamburger-btn material-symbols-rounded">menu</span>
+
+        <!-- Website logo -->
+        <a href="#" class="logo">
+          <img src="logo.png" alt="logo" />
+          <h2>Promtico</h2>
+        </a>
+
+        <!-- Navigation links -->
+        <ul class="links">
+          <!-- Close button for mobile navigation -->
+          <span class="close-btn material-symbols-rounded">close</span>
+
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+
+        <!-- Button to open the login popup -->
+        <button class="login-btn">LOG IN</button>
+      </nav>
+    </header>
+
+    <!-- Background blur when popup is active -->
+    <div class="blur-bg-overlay"></div>
+
+    <!-- Login & Signup popup container -->
+    <div class="form-popup">
+      <!-- Close button for popup -->
+      <span class="close-btn material-symbols-rounded">close</span>
+
+      <!-- Login form section -->
+      <div class="form-box login">
+        <!-- Left-side text/content -->
+        <div class="form-details">
+          <h2>Welcome Back</h2>
+        </div>
+
+        <!-- Right-side actual form fields -->
+        <div class="form-content">
+          <h2>LOGIN</h2>
+
+          <form action="#">
+            <!-- Email input -->
+            <div class="input-field">
+              <input type="text" required />
+              <label>Email</label>
+            </div>
+
+            <!-- Password input -->
+            <div class="input-field">
+              <input type="password" required />
+              <label>Password</label>
+            </div>
+
+            <!-- Forgot password link -->
+            <a href="#" class="forgot-pass-link">Forgot password?</a>
+
+            <!-- Login submit button -->
+            <button type="submit">Log In</button>
+          </form>
+
+          <!-- Switch to signup form -->
+          <div class="bottom-link">
+            Don't have an account?
+            <a href="#" id="signup-link">Signup</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signup form section -->
+      <div class="form-box signup">
+        <!-- Left-side text/content -->
+        <div class="form-details">
+          <h2>Create Account</h2>
+        </div>
+
+        <!-- Right-side signup inputs -->
+        <div class="form-content">
+          <h2>SIGNUP</h2>
+
+          <form action="#">
+            <!-- Email input -->
+            <div class="input-field">
+              <input type="text" required />
+              <label>Enter your email</label>
+            </div>
+
+            <!-- Password input -->
+            <div class="input-field">
+              <input type="password" required />
+              <label>Create password</label>
+            </div>
+
+            <!-- Terms & Conditions checkbox -->
+            <div class="policy-text">
+              <input type="checkbox" id="policy" />
+              <label for="policy">
+                I agree the
+                <a href="#" class="option">Terms & Conditions</a>
+              </label>
+            </div>
+
+            <!-- Signup button -->
+            <button type="submit">Sign Up</button>
+          </form>
+
+          <!-- Switch to login form -->
+          <div class="bottom-link">
+            Already have an account?
+            <a href="#" id="login-link">Login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
